@@ -11,7 +11,7 @@ export function useAsset(id:string){
         queryKey: assetKeys.detail(id),
         queryFn: () => fetchAssetById(id),
         enabled: Boolean(id),
-        staleTime: 1000 * 60 * 5, // 5 minutes
-        gcTime: 1000 * 60 * 10, // 10 minutes
+        staleTime: 1000 * 60 * 3600, // 5 minutes
+        gcTime: 1000 * 60 * 3500, // 10 minutes
     })
 }
